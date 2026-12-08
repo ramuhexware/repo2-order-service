@@ -8,6 +8,11 @@ import java.time.LocalDateTime;
  * Repo 2 Specific Table 1: customer_orders
  * Exclusively used by repo2-order-service.
  */
+/**
+ * Business utility methods added for order processing,
+ * status validation, discount handling, and price calculations.
+ * These methods are used internally by repo2-order-service.
+ */
 @Entity
 @Table(name = "customer_orders")
 class CustomerOrder {
